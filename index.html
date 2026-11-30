@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On Air</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#explore">On Air</a>
+  <nav>
+    <a href="#explore" data-view="explore">Explore</a>
+    <a href="#trends" data-view="trends">Trends</a>
+    <a href="#overton" data-view="overton">Overton view</a>
+    <a href="#about" data-view="about">About</a>
+  </nav>
+</header>
+<div class="banner" id="banner">Prototype running on dummy data. Text, speakers and party positions are placeholders.</div>
+
+<main>
+  <!-- EXPLORE -->
+  <section id="view-explore" class="view">
+    <aside class="facets">
+      <input id="q" type="search" placeholder="Search transcripts…">
+      <div class="facet"><h3>Topic</h3><div id="f-topic"></div></div>
+      <div class="facet"><h3>Party</h3><div id="f-party"></div></div>
+      <div class="facet"><h3>Format</h3><div id="f-format"></div></div>
+      <div class="facet"><h3>Year</h3><div id="f-year"></div></div>
+      <div class="facet">
+        <h3>Topic confidence ≥ <span id="conf-val">0.5</span></h3>
+        <input id="conf" type="range" min="0" max="0.95" step="0.05" value="0.5">
+      </div>
+      <label class="check"><input id="f-int" type="checkbox"> Include interviewer questions</label>
+      <button id="reset" class="link">Clear all filters</button>
+    </aside>
+    <div class="results">
+      <div class="results-head"><span id="count"></span></div>
+      <div id="list"></div>
+      <button id="more" class="more">Show more</button>
+    </div>
+  </section>
+
+  <!-- TRENDS -->
+  <section id="view-trends" class="view">
+    <h1>Which topics got airtime, year by year</h1>
+    <p class="lead">Share of politicians' speaking time (in words) per topic. Pick a topic to highlight it, and narrow by party or format.</p>
+    <div class="controls">
+      <label>Highlight <select id="t-topic"></select></label>
+      <label>Party <select id="t-party"></select></label>
+      <label>Format <select id="t-format"></select></label>
+    </div>
+    <div id="trends-chart" class="chart"></div>
+  </section>
+
+  <!-- OVERTON -->
+  <section id="view-overton" class="view">
+    <h1>Overton view</h1>
+    <p class="lead">For one topic, each year is a row. Each party that spoke about the topic sits at its position on that issue and is sized by its airtime. The shaded band is the window: the range of positions that got a hearing that year.</p>
+    <div class="controls">
+      <label>Topic <select id="o-topic"></select></label>
+      <label>Format <select id="o-format"></select></label>
+    </div>
+    <div class="overton-wrap">
+      <div id="overton-chart" class="chart"></div>
+      <aside class="explain">
+        <h3>How to read this</h3>
+        <p>Positions come from the Chapel Hill Expert Survey (CHES), which rates parties, not individual politicians. A party's dot shows where the party stands in general, not what was said in a particular interview.</p>
+        <p>A party is inside the window if it got at least 5% of the airtime on this topic that year. The blue tick marks the airtime-weighted middle of the debate.</p>
+        <p>Topics without a matching CHES issue (e.g. Health) can't be shown here.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="view-about" class="view prose">
+    <h1>About On Air</h1>
+    <p>On Air is a searchable archive of German political TV interviews, organised by topic, speaker and party. It is built on the PolInterviews dataset (Birkenmaier et al., 2025): transcripts of 99 interviews with 33 senior politicians, broadcast between 2020 and 2024.</p>
+    <h2>How the content is organised</h2>
+    <ul>
+      <li><strong>Topics:</strong> a two-level controlled vocabulary (SKOS), derived from IPTC Media Topics. Every speaker turn is tagged automatically with one or more topics, each with a confidence score.</li>
+      <li><strong>Speakers and parties:</strong> politicians are identified by their Wikidata IDs and linked to their party.</li>
+      <li><strong>Party positions:</strong> taken from the Chapel Hill Expert Survey, 2019 and 2024 waves.</li>
+    </ul>
+    <h2>Site map</h2>
+    <ul>
+      <li><a href="#explore">Explore</a>: search and filter transcript segments</li>
+      <li><a href="#trends">Trends</a>: topic airtime per year</li>
+      <li><a href="#overton">Overton view</a>: range of party positions heard per topic and year</li>
+      <li>About: this page</li>
+    </ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
