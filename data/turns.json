@@ -1,0 +1,7452 @@
+[
+{
+"turn_id": "vid001_t001",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 104,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 33,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid001_t002",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 129,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 204,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.71
+}
+]
+},
+{
+"turn_id": "vid001_t003",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 256,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 29,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid001_t004",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 290,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 106,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid001_t005",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 379,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 43,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.6
+}
+]
+},
+{
+"turn_id": "vid001_t006",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 409,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 90,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.84
+},
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.32
+}
+]
+},
+{
+"turn_id": "vid001_t007",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 463,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 39,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid001_t008",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 509,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 212,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.49
+},
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.58
+}
+]
+},
+{
+"turn_id": "vid001_t009",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 624,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 16,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid001_t010",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 665,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 132,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid001_t011",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 746,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 34,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid001_t012",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 786,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 93,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid001_t013",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 842,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 20,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid001_t014",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 865,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 170,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.82
+}
+]
+},
+{
+"turn_id": "vid001_t015",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 979,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 45,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid001_t016",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 1020,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 228,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.88
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.36
+}
+]
+},
+{
+"turn_id": "vid001_t017",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1173,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 26,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid001_t018",
+"video_id": "vid001",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 1223,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 218,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid002_t001",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 81,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 27,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid002_t002",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 103,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 113,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.63
+},
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid002_t003",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 187,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 34,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.77
+}
+]
+},
+{
+"turn_id": "vid002_t004",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 218,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 222,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid002_t005",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 341,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 42,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid002_t006",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 386,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 81,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.83
+}
+]
+},
+{
+"turn_id": "vid002_t007",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 441,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 31,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.53
+}
+]
+},
+{
+"turn_id": "vid002_t008",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 495,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 66,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid002_t009",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 549,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 31,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid002_t010",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 583,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 196,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.62
+},
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid002_t011",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 700,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 21,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.83
+}
+]
+},
+{
+"turn_id": "vid002_t012",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 716,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 131,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.81
+}
+]
+},
+{
+"turn_id": "vid002_t013",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 814,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 40,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid002_t014",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 862,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 80,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid002_t015",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 937,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 34,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid002_t016",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 981,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 224,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid002_t017",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1110,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 30,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid002_t018",
+"video_id": "vid002",
+"format": "ARD Sommerinterview",
+"year": 2020,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1151,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 82,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid003_t001",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 46,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 15,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid003_t002",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 67,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 216,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid003_t003",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 215,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 32,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid003_t004",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 242,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 194,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid003_t005",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 357,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 15,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.71
+}
+]
+},
+{
+"turn_id": "vid003_t006",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 389,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 126,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid003_t007",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 486,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 36,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.88
+}
+]
+},
+{
+"turn_id": "vid003_t008",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 541,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 93,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.72
+}
+]
+},
+{
+"turn_id": "vid003_t009",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 603,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 34,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid003_t010",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 655,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 218,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid003_t011",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 804,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 30,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid003_t012",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 827,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 123,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.85
+}
+]
+},
+{
+"turn_id": "vid003_t013",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 928,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 15,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid003_t014",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 972,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 215,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid003_t015",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1114,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 31,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.93
+}
+]
+},
+{
+"turn_id": "vid003_t016",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1146,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 174,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid003_t017",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1253,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 28,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid003_t018",
+"video_id": "vid003",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1281,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 243,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.52
+}
+]
+},
+{
+"turn_id": "vid004_t001",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 42,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 27,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid004_t002",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 74,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 101,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.63
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid004_t003",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 130,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 25,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.82
+}
+]
+},
+{
+"turn_id": "vid004_t004",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 171,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 144,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.72
+},
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.33
+}
+]
+},
+{
+"turn_id": "vid004_t005",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 265,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 16,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid004_t006",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 286,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 168,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid004_t007",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 407,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 33,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid004_t008",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 431,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 236,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.59
+},
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.33
+}
+]
+},
+{
+"turn_id": "vid004_t009",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 568,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 17,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid004_t010",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 602,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 201,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.77
+},
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid004_t011",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 723,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 16,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid004_t012",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 769,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 254,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.71
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid004_t013",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 903,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 15,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.72
+}
+]
+},
+{
+"turn_id": "vid004_t014",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 930,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 174,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid004_t015",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1047,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 31,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid004_t016",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1088,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 110,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid004_t017",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1151,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 41,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid004_t018",
+"video_id": "vid004",
+"format": "Caren Miosga",
+"year": 2020,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1192,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 170,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.8
+}
+]
+},
+{
+"turn_id": "vid005_t001",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 61,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 37,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid005_t002",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 101,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 174,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid005_t003",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 228,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 25,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid005_t004",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 256,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 60,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid005_t005",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 303,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 22,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid005_t006",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 324,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 96,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid005_t007",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 391,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 17,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid005_t008",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 428,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 255,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.53
+}
+]
+},
+{
+"turn_id": "vid005_t009",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 569,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 16,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid005_t010",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 609,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 247,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid005_t011",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 738,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 41,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid005_t012",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 765,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 94,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid005_t013",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 820,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 35,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid005_t014",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 842,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 176,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.93
+}
+]
+},
+{
+"turn_id": "vid005_t015",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 940,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 36,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.58
+}
+]
+},
+{
+"turn_id": "vid005_t016",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 967,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 127,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.57
+}
+]
+},
+{
+"turn_id": "vid005_t017",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1064,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 30,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid005_t018",
+"video_id": "vid005",
+"format": "Markus Lanz",
+"year": 2021,
+"speaker": "Politician K",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1102,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 256,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.49
+},
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid006_t001",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 37,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 30,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid006_t002",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 70,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 232,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid006_t003",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 198,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 43,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid006_t004",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 254,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 64,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.88
+}
+]
+},
+{
+"turn_id": "vid006_t005",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 319,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 23,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid006_t006",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 340,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 96,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.95
+},
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid006_t007",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 416,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 22,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid006_t008",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 442,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 60,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid006_t009",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 503,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 26,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid006_t010",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 521,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 143,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid006_t011",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 597,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 43,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid006_t012",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 648,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 159,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid006_t013",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 749,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 42,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid006_t014",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 793,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 222,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid006_t015",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 929,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 21,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid006_t016",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 969,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 201,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid006_t017",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1102,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 34,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid006_t018",
+"video_id": "vid006",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1159,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 92,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid007_t001",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 60,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 24,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid007_t002",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 87,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 79,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.74
+}
+]
+},
+{
+"turn_id": "vid007_t003",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 152,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 39,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.73
+}
+]
+},
+{
+"turn_id": "vid007_t004",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 191,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 83,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid007_t005",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 249,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 43,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid007_t006",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 308,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 113,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.84
+}
+]
+},
+{
+"turn_id": "vid007_t007",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 392,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 19,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid007_t008",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 421,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 158,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid007_t009",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 506,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 19,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid007_t010",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 551,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 60,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.96
+},
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.36
+}
+]
+},
+{
+"turn_id": "vid007_t011",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 619,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 36,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid007_t012",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 644,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 60,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.75
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid007_t013",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 712,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 35,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid007_t014",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 753,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 194,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.65
+},
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.3
+}
+]
+},
+{
+"turn_id": "vid007_t015",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 874,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 29,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid007_t016",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 908,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 181,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid007_t017",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1022,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 16,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid007_t018",
+"video_id": "vid007",
+"format": "ARD Sommerinterview",
+"year": 2021,
+"speaker": "Politician L",
+"role": "politician",
+"party": "Grüne",
+"start_seconds": 1061,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 80,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid008_t001",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 73,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 37,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid008_t002",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 96,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 134,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid008_t003",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 187,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 39,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid008_t004",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 227,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 254,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid008_t005",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 370,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 43,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid008_t006",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 399,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 212,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.48
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid008_t007",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 513,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 20,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid008_t008",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 535,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 80,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid008_t009",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 613,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 38,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.8
+}
+]
+},
+{
+"turn_id": "vid008_t010",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 661,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 155,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.54
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.44
+}
+]
+},
+{
+"turn_id": "vid008_t011",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 750,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 32,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid008_t012",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 790,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 170,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid008_t013",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 908,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 21,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid008_t014",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 924,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 221,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.85
+},
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.33
+}
+]
+},
+{
+"turn_id": "vid008_t015",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1042,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 23,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid008_t016",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1079,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 152,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid008_t017",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1180,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 44,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.83
+}
+]
+},
+{
+"turn_id": "vid008_t018",
+"video_id": "vid008",
+"format": "Maischberger",
+"year": 2021,
+"speaker": "Politician M",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1211,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 66,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid009_t001",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 93,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 19,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.45
+}
+]
+},
+{
+"turn_id": "vid009_t002",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 126,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 237,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid009_t003",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 272,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 40,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.72
+}
+]
+},
+{
+"turn_id": "vid009_t004",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 322,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 252,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.48
+},
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.36
+}
+]
+},
+{
+"turn_id": "vid009_t005",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 480,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 43,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid009_t006",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 511,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 113,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid009_t007",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 583,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 22,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.77
+}
+]
+},
+{
+"turn_id": "vid009_t008",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 614,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 251,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.84
+}
+]
+},
+{
+"turn_id": "vid009_t009",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 762,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 24,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid009_t010",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 795,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 110,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.58
+},
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.43
+}
+]
+},
+{
+"turn_id": "vid009_t011",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 880,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 23,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid009_t012",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 902,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 227,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid009_t013",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1034,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 41,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid009_t014",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1077,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 119,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid009_t015",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1153,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 44,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid009_t016",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1196,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 258,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid009_t017",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1352,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 21,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.52
+}
+]
+},
+{
+"turn_id": "vid009_t018",
+"video_id": "vid009",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1380,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 125,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid010_t001",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 109,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 24,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid010_t002",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 161,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 183,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid010_t003",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 266,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 35,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid010_t004",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 305,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 164,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.67
+},
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid010_t005",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 393,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 42,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid010_t006",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 444,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 246,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.68
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid010_t007",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 595,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 29,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid010_t008",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 649,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 96,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid010_t009",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 725,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 38,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid010_t010",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 759,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 193,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid010_t011",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 872,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 24,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid010_t012",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 919,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 140,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid010_t013",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1004,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 35,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.77
+}
+]
+},
+{
+"turn_id": "vid010_t014",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1038,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 181,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid010_t015",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1143,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 27,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.58
+}
+]
+},
+{
+"turn_id": "vid010_t016",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1173,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 70,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid010_t017",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1220,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 27,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid010_t018",
+"video_id": "vid010",
+"format": "Markus Lanz",
+"year": 2022,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1257,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 226,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid011_t001",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 52,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 15,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid011_t002",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 92,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 255,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid011_t003",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 249,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 18,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid011_t004",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 268,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 173,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.47
+},
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.32
+}
+]
+},
+{
+"turn_id": "vid011_t005",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 391,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 43,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid011_t006",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 421,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 217,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid011_t007",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 565,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 24,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.81
+}
+]
+},
+{
+"turn_id": "vid011_t008",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 596,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 76,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.53
+}
+]
+},
+{
+"turn_id": "vid011_t009",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 656,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 43,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.58
+}
+]
+},
+{
+"turn_id": "vid011_t010",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 712,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 113,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.71
+}
+]
+},
+{
+"turn_id": "vid011_t011",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 775,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 21,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid011_t012",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 807,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 233,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid011_t013",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 935,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 39,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.9
+}
+]
+},
+{
+"turn_id": "vid011_t014",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 987,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 202,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.58
+}
+]
+},
+{
+"turn_id": "vid011_t015",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1118,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 38,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid011_t016",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1165,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 207,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.85
+}
+]
+},
+{
+"turn_id": "vid011_t017",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1284,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 34,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.6
+}
+]
+},
+{
+"turn_id": "vid011_t018",
+"video_id": "vid011",
+"format": "ZDF Sommerinterview",
+"year": 2022,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1339,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 124,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.83
+}
+]
+},
+{
+"turn_id": "vid012_t001",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 108,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 35,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid012_t002",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 138,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 185,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.46
+},
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.34
+}
+]
+},
+{
+"turn_id": "vid012_t003",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 257,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 32,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid012_t004",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 291,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 153,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.53
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid012_t005",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 376,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 35,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid012_t006",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 414,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 62,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid012_t007",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 483,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 38,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid012_t008",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 509,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 75,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.55
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid012_t009",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 563,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 19,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid012_t010",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 588,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 190,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid012_t011",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 718,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 37,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid012_t012",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 770,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 80,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid012_t013",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 831,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 22,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid012_t014",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 863,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 242,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.81
+}
+]
+},
+{
+"turn_id": "vid012_t015",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1005,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 24,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid012_t016",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1054,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 63,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.89
+},
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid012_t017",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1102,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 43,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid012_t018",
+"video_id": "vid012",
+"format": "Caren Miosga",
+"year": 2022,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1162,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 180,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.9
+}
+]
+},
+{
+"turn_id": "vid013_t001",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 57,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 27,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.74
+}
+]
+},
+{
+"turn_id": "vid013_t002",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 85,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 97,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid013_t003",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 160,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 19,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid013_t004",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 176,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 238,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid013_t005",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 323,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 21,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.91
+}
+]
+},
+{
+"turn_id": "vid013_t006",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 362,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 87,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.51
+},
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid013_t007",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 440,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 18,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid013_t008",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 474,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 146,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid013_t009",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 555,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 37,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.85
+}
+]
+},
+{
+"turn_id": "vid013_t010",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 610,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 181,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.86
+},
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.44
+}
+]
+},
+{
+"turn_id": "vid013_t011",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 708,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 32,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.75
+}
+]
+},
+{
+"turn_id": "vid013_t012",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 747,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 103,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid013_t013",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 806,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 15,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.71
+}
+]
+},
+{
+"turn_id": "vid013_t014",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 829,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 186,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.75
+},
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.39
+}
+]
+},
+{
+"turn_id": "vid013_t015",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 937,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 18,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid013_t016",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 986,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 86,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid013_t017",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1039,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 28,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid013_t018",
+"video_id": "vid013",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician E",
+"role": "politician",
+"party": "FDP",
+"start_seconds": 1077,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 127,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.71
+}
+]
+},
+{
+"turn_id": "vid014_t001",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 98,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 34,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid014_t002",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 140,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 193,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.79
+}
+]
+},
+{
+"turn_id": "vid014_t003",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 251,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 29,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.75
+}
+]
+},
+{
+"turn_id": "vid014_t004",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 278,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 145,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.57
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid014_t005",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 370,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 38,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid014_t006",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 409,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 143,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid014_t007",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 491,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 20,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid014_t008",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 515,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 97,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.68
+},
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.38
+}
+]
+},
+{
+"turn_id": "vid014_t009",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 592,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 29,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid014_t010",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 638,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 237,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.6
+},
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.3
+}
+]
+},
+{
+"turn_id": "vid014_t011",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 776,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 44,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid014_t012",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 817,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 233,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid014_t013",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 944,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 43,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.82
+}
+]
+},
+{
+"turn_id": "vid014_t014",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 980,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 124,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid014_t015",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1073,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 31,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid014_t016",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1113,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 259,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.92
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.36
+}
+]
+},
+{
+"turn_id": "vid014_t017",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1259,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 31,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid014_t018",
+"video_id": "vid014",
+"format": "ARD Sommerinterview",
+"year": 2023,
+"speaker": "Politician C",
+"role": "politician",
+"party": "SPD",
+"start_seconds": 1292,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 243,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid015_t001",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 88,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 21,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid015_t002",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 110,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 246,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid015_t003",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 262,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 27,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid015_t004",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 306,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 220,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.75
+},
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid015_t005",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 454,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 22,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid015_t006",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 480,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 93,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid015_t007",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 561,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 35,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid015_t008",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 592,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 150,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid015_t009",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 707,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 35,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid015_t010",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 743,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 128,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid015_t011",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 842,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 15,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid015_t012",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 873,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 142,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.77
+},
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.67
+}
+]
+},
+{
+"turn_id": "vid015_t013",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 973,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 16,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid015_t014",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 994,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 195,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.79
+},
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.42
+}
+]
+},
+{
+"turn_id": "vid015_t015",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1102,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 33,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid015_t016",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1151,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 148,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.92
+}
+]
+},
+{
+"turn_id": "vid015_t017",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1240,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 34,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.8
+}
+]
+},
+{
+"turn_id": "vid015_t018",
+"video_id": "vid015",
+"format": "Markus Lanz",
+"year": 2023,
+"speaker": "Politician G",
+"role": "politician",
+"party": "Linke",
+"start_seconds": 1297,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 222,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.71
+},
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid016_t001",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 63,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 28,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid016_t002",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 117,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 74,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.81
+},
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.54
+}
+]
+},
+{
+"turn_id": "vid016_t003",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 159,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 20,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.81
+}
+]
+},
+{
+"turn_id": "vid016_t004",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 205,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 230,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid016_t005",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 329,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 20,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid016_t006",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 346,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 234,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.87
+},
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.6
+}
+]
+},
+{
+"turn_id": "vid016_t007",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 477,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 16,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid016_t008",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 511,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 84,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid016_t009",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 593,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 39,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid016_t010",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 644,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 124,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.6
+}
+]
+},
+{
+"turn_id": "vid016_t011",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 736,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 25,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.9
+}
+]
+},
+{
+"turn_id": "vid016_t012",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 775,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 112,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid016_t013",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 855,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 19,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid016_t014",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 871,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 162,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.73
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.3
+}
+]
+},
+{
+"turn_id": "vid016_t015",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 969,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 41,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid016_t016",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 1028,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 216,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid016_t017",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1146,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 21,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid016_t018",
+"video_id": "vid016",
+"format": "ZDF Sommerinterview",
+"year": 2023,
+"speaker": "Politician B",
+"role": "politician",
+"party": "CSU",
+"start_seconds": 1172,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 85,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.67
+},
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid017_t001",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 68,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 20,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid017_t002",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 86,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 187,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.88
+}
+]
+},
+{
+"turn_id": "vid017_t003",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 210,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 33,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid017_t004",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 231,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 234,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.97
+}
+]
+},
+{
+"turn_id": "vid017_t005",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 362,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 30,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid017_t006",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 412,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 114,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.67
+},
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.39
+}
+]
+},
+{
+"turn_id": "vid017_t007",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 481,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 19,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.82
+}
+]
+},
+{
+"turn_id": "vid017_t008",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 510,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 175,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.93
+}
+]
+},
+{
+"turn_id": "vid017_t009",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 611,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 38,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid017_t010",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 666,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 177,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.93
+},
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.32
+}
+]
+},
+{
+"turn_id": "vid017_t011",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 764,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 27,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid017_t012",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 813,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 215,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.94
+}
+]
+},
+{
+"turn_id": "vid017_t013",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 955,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 36,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid017_t014",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 988,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 221,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid017_t015",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1120,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 40,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.6
+}
+]
+},
+{
+"turn_id": "vid017_t016",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1148,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Gesundheit …",
+"n_words": 219,
+"topics": [
+{
+"topic": "health",
+"subtopic": "care",
+"confidence": 0.9
+}
+]
+},
+{
+"turn_id": "vid017_t017",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1262,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 41,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.75
+}
+]
+},
+{
+"turn_id": "vid017_t018",
+"video_id": "vid017",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician I",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1302,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 156,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid018_t001",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 71,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 23,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.76
+}
+]
+},
+{
+"turn_id": "vid018_t002",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 89,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 133,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid018_t003",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 195,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 36,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid018_t004",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 223,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 198,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.55
+}
+]
+},
+{
+"turn_id": "vid018_t005",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 341,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 24,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid018_t006",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 371,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 125,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.86
+}
+]
+},
+{
+"turn_id": "vid018_t007",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 443,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 32,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.57
+}
+]
+},
+{
+"turn_id": "vid018_t008",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 497,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Umwelt & Energie …",
+"n_words": 126,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid018_t009",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 577,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 21,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid018_t010",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 610,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 152,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid018_t011",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 700,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 22,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.64
+}
+]
+},
+{
+"turn_id": "vid018_t012",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 722,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 155,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.53
+}
+]
+},
+{
+"turn_id": "vid018_t013",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 826,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 23,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid018_t014",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 855,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 204,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid018_t015",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 979,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 28,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.85
+}
+]
+},
+{
+"turn_id": "vid018_t016",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1006,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 125,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.55
+},
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.32
+}
+]
+},
+{
+"turn_id": "vid018_t017",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1108,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 26,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.7
+}
+]
+},
+{
+"turn_id": "vid018_t018",
+"video_id": "vid018",
+"format": "Markus Lanz",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1130,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 213,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.82
+},
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.56
+}
+]
+},
+{
+"turn_id": "vid019_t001",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 87,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 42,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.97
+}
+]
+},
+{
+"turn_id": "vid019_t002",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 127,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 104,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.94
+},
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.63
+}
+]
+},
+{
+"turn_id": "vid019_t003",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 187,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Soziales …",
+"n_words": 23,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid019_t004",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 212,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 141,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.8
+}
+]
+},
+{
+"turn_id": "vid019_t005",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 315,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 39,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.62
+}
+]
+},
+{
+"turn_id": "vid019_t006",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 355,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 159,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.65
+}
+]
+},
+{
+"turn_id": "vid019_t007",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 448,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 44,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.69
+}
+]
+},
+{
+"turn_id": "vid019_t008",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 487,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 69,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.49
+}
+]
+},
+{
+"turn_id": "vid019_t009",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 549,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 43,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid019_t010",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 599,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Sicherheit & Verteidigung …",
+"n_words": 65,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.96
+}
+]
+},
+{
+"turn_id": "vid019_t011",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 650,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 30,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.52
+}
+]
+},
+{
+"turn_id": "vid019_t012",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 684,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 248,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid019_t013",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 841,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 42,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.66
+}
+]
+},
+{
+"turn_id": "vid019_t014",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 876,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 66,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.62
+},
+{
+"topic": "environment",
+"subtopic": "climate",
+"confidence": 0.43
+}
+]
+},
+{
+"turn_id": "vid019_t015",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 944,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 18,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid019_t016",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 971,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 203,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.51
+}
+]
+},
+{
+"turn_id": "vid019_t017",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1100,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Gesundheit …",
+"n_words": 28,
+"topics": [
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.93
+}
+]
+},
+{
+"turn_id": "vid019_t018",
+"video_id": "vid019",
+"format": "ARD Sommerinterview",
+"year": 2024,
+"speaker": "Politician F",
+"role": "politician",
+"party": "AfD",
+"start_seconds": 1125,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 159,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid020_t001",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 86,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 40,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.52
+}
+]
+},
+{
+"turn_id": "vid020_t002",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 111,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 194,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.68
+}
+]
+},
+{
+"turn_id": "vid020_t003",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 226,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 23,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.89
+}
+]
+},
+{
+"turn_id": "vid020_t004",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 275,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 257,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.55
+},
+{
+"topic": "economy",
+"subtopic": "jobs",
+"confidence": 0.59
+}
+]
+},
+{
+"turn_id": "vid020_t005",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 425,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 20,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.8
+}
+]
+},
+{
+"turn_id": "vid020_t006",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 452,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 209,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "asylum",
+"confidence": 0.48
+}
+]
+},
+{
+"turn_id": "vid020_t007",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 587,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 41,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.72
+}
+]
+},
+{
+"turn_id": "vid020_t008",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 634,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 145,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.9
+}
+]
+},
+{
+"turn_id": "vid020_t009",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 711,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Umwelt & Energie …",
+"n_words": 28,
+"topics": [
+{
+"topic": "environment",
+"subtopic": "energy",
+"confidence": 0.52
+}
+]
+},
+{
+"turn_id": "vid020_t010",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 747,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 123,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.47
+}
+]
+},
+{
+"turn_id": "vid020_t011",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 813,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Wirtschaft & Finanzen …",
+"n_words": 26,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "inflation",
+"confidence": 0.95
+}
+]
+},
+{
+"turn_id": "vid020_t012",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 835,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Wirtschaft & Finanzen …",
+"n_words": 90,
+"topics": [
+{
+"topic": "economy",
+"subtopic": "taxes",
+"confidence": 0.87
+}
+]
+},
+{
+"turn_id": "vid020_t013",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 905,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 39,
+"topics": [
+{
+"topic": "security",
+"subtopic": "bundeswehr",
+"confidence": 0.75
+}
+]
+},
+{
+"turn_id": "vid020_t014",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 932,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 134,
+"topics": [
+{
+"topic": "social",
+"subtopic": "pensions",
+"confidence": 0.68
+},
+{
+"topic": "health",
+"subtopic": "pandemic",
+"confidence": 0.31
+}
+]
+},
+{
+"turn_id": "vid020_t015",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1009,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Sicherheit & Verteidigung …",
+"n_words": 22,
+"topics": [
+{
+"topic": "security",
+"subtopic": "ukraine",
+"confidence": 0.5
+}
+]
+},
+{
+"turn_id": "vid020_t016",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1041,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Soziales …",
+"n_words": 202,
+"topics": [
+{
+"topic": "social",
+"subtopic": "housing",
+"confidence": 0.46
+}
+]
+},
+{
+"turn_id": "vid020_t017",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Interviewer",
+"role": "interviewer",
+"party": null,
+"start_seconds": 1159,
+"video_url": null,
+"text": "[Dummy-Text] Frage zum Thema Migration & Asyl …",
+"n_words": 23,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "borders",
+"confidence": 0.78
+}
+]
+},
+{
+"turn_id": "vid020_t018",
+"video_id": "vid020",
+"format": "Caren Miosga",
+"year": 2024,
+"speaker": "Politician A",
+"role": "politician",
+"party": "CDU",
+"start_seconds": 1204,
+"video_url": null,
+"text": "[Dummy-Text] Antwort zum Thema Migration & Asyl …",
+"n_words": 193,
+"topics": [
+{
+"topic": "migration",
+"subtopic": "integration",
+"confidence": 0.5
+}
+]
+}
+]

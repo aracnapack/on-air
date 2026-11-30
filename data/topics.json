@@ -1,0 +1,155 @@
+{
+ "_note": "DUMMY vocabulary. Taisce replaces this with the final topic list.",
+ "topics": [
+  {
+   "id": "economy",
+   "label_en": "Economy & Finance",
+   "label_de": "Wirtschaft & Finanzen",
+   "description": "Taxes, inflation, jobs, the budget.",
+   "ches_dimension": "lrecon",
+   "subtopics": [
+    {
+     "id": "taxes",
+     "label_en": "Taxes",
+     "label_de": "Steuern"
+    },
+    {
+     "id": "inflation",
+     "label_en": "Inflation & prices",
+     "label_de": "Inflation & Preise"
+    },
+    {
+     "id": "jobs",
+     "label_en": "Jobs",
+     "label_de": "Arbeitsmarkt"
+    }
+   ]
+  },
+  {
+   "id": "migration",
+   "label_en": "Migration & Asylum",
+   "label_de": "Migration & Asyl",
+   "description": "Asylum, integration, borders.",
+   "ches_dimension": "immigrate_policy",
+   "subtopics": [
+    {
+     "id": "asylum",
+     "label_en": "Asylum",
+     "label_de": "Asyl"
+    },
+    {
+     "id": "integration",
+     "label_en": "Integration",
+     "label_de": "Integration"
+    },
+    {
+     "id": "borders",
+     "label_en": "Border control",
+     "label_de": "Grenzkontrollen"
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "label_en": "Health",
+   "label_de": "Gesundheit",
+   "description": "The pandemic, hospitals, care.",
+   "ches_dimension": null,
+   "subtopics": [
+    {
+     "id": "pandemic",
+     "label_en": "Pandemic",
+     "label_de": "Pandemie"
+    },
+    {
+     "id": "care",
+     "label_en": "Care & hospitals",
+     "label_de": "Pflege & Kliniken"
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "label_en": "Environment & Energy",
+   "label_de": "Umwelt & Energie",
+   "description": "Climate policy, energy supply.",
+   "ches_dimension": "environment",
+   "subtopics": [
+    {
+     "id": "climate",
+     "label_en": "Climate",
+     "label_de": "Klima"
+    },
+    {
+     "id": "energy",
+     "label_en": "Energy supply",
+     "label_de": "Energieversorgung"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "label_en": "Security & Defence",
+   "label_de": "Sicherheit & Verteidigung",
+   "description": "The war in Ukraine, the armed forces.",
+   "ches_dimension": null,
+   "subtopics": [
+    {
+     "id": "ukraine",
+     "label_en": "War in Ukraine",
+     "label_de": "Krieg in der Ukraine"
+    },
+    {
+     "id": "bundeswehr",
+     "label_en": "Armed forces",
+     "label_de": "Bundeswehr"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "label_en": "Social Affairs",
+   "label_de": "Soziales",
+   "description": "Housing, pensions, social benefits.",
+   "ches_dimension": "redistribution",
+   "subtopics": [
+    {
+     "id": "housing",
+     "label_en": "Housing",
+     "label_de": "Wohnen"
+    },
+    {
+     "id": "pensions",
+     "label_en": "Pensions",
+     "label_de": "Rente"
+    }
+   ]
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "immigrate_policy",
+   "label": "Immigration policy",
+   "low_label": "More open",
+   "high_label": "More restrictive"
+  },
+  {
+   "id": "environment",
+   "label": "Environment vs growth",
+   "low_label": "Environment first",
+   "high_label": "Growth first"
+  },
+  {
+   "id": "lrecon",
+   "label": "Economic left–right",
+   "low_label": "Economic left",
+   "high_label": "Economic right"
+  },
+  {
+   "id": "redistribution",
+   "label": "Redistribution",
+   "low_label": "For redistribution",
+   "high_label": "Against redistribution"
+  }
+ ]
+}
