@@ -1,127 +1,406 @@
 {
- "_note": "DUMMY vocabulary. Taisce replaces this with the final topic list.",
  "topics": [
   {
-   "id": "economy",
-   "label_en": "Economy & Finance",
-   "label_de": "Wirtschaft & Finanzen",
-   "description": "Taxes, inflation, jobs, the budget.",
-   "ches_dimension": "lrecon",
-   "subtopics": [
-    {
-     "id": "taxes",
-     "label_en": "Taxes",
-     "label_de": "Steuern"
-    },
-    {
-     "id": "inflation",
-     "label_en": "Inflation & prices",
-     "label_de": "Inflation & Preise"
-    },
-    {
-     "id": "jobs",
-     "label_en": "Jobs",
-     "label_de": "Arbeitsmarkt"
-    }
-   ]
-  },
-  {
-   "id": "migration",
-   "label_en": "Migration & Asylum",
-   "label_de": "Migration & Asyl",
-   "description": "Asylum, integration, borders.",
+   "id": "immigration",
+   "label_en": "Immigration",
+   "label_de": "Einwanderung",
+   "description": "Policies concerning the movement, admission and settlement of people from other countries.",
    "ches_dimension": "immigrate_policy",
    "subtopics": [
     {
-     "id": "asylum",
-     "label_en": "Asylum",
-     "label_de": "Asyl"
+     "id": "skilled_labour_migration",
+     "label_en": "Skilled labour migration",
+     "label_de": "Fachkräfteeinwanderung"
     },
     {
-     "id": "integration",
-     "label_en": "Integration",
-     "label_de": "Integration"
+     "id": "asylum_and_refugees",
+     "label_en": "Asylum and refugees",
+     "label_de": "Asyl und Flüchtlinge"
     },
     {
-     "id": "borders",
-     "label_en": "Border control",
-     "label_de": "Grenzkontrollen"
+     "id": "irregular_immigration",
+     "label_en": "Irregular immigration",
+     "label_de": "Irreguläre Migration"
+    },
+    {
+     "id": "immigration_restrictions",
+     "label_en": "Immigration restrictions",
+     "label_de": "Zuwanderungsbeschränkungen"
+    },
+    {
+     "id": "integration_and_social_inclusion",
+     "label_en": "Integration and social inclusion",
+     "label_de": "Integration und soziale Teilhabe"
+    },
+    {
+     "id": "deportation_and_return_policies",
+     "label_en": "Deportation and return policies",
+     "label_de": "Abschiebungs- und Rückführungspolitik"
+    },
+    {
+     "id": "citizenship_and_residency",
+     "label_en": "Citizenship and residency",
+     "label_de": "Staatsangehörigkeit und Aufenthaltsrecht"
+    },
+    {
+     "id": "international_migration_agreements",
+     "label_en": "International migration agreements",
+     "label_de": "Internationale Migrationsabkommen"
+    },
+    {
+     "id": "refugee_reception_and_distribution",
+     "label_en": "Refugee reception and distribution",
+     "label_de": "Flüchtlingsaufnahme und -verteilung"
+    },
+    {
+     "id": "causes_of_migration_and_displacement",
+     "label_en": "Causes of migration and displacement",
+     "label_de": "Migrations- und Fluchtursachen"
+    },
+    {
+     "id": "migrant_welfare_and_social_benefits",
+     "label_en": "Migrant welfare and social benefits",
+     "label_de": "Sozialleistungen für Migranten"
     }
    ]
   },
   {
-   "id": "health",
-   "label_en": "Health",
-   "label_de": "Gesundheit",
-   "description": "The pandemic, hospitals, care.",
+   "id": "healthcare",
+   "label_en": "Healthcare",
+   "label_de": "Gesundheitswesen",
+   "description": "Policies concerning the provision, organisation and protection of individual and public health.",
    "ches_dimension": null,
    "subtopics": [
     {
-     "id": "pandemic",
-     "label_en": "Pandemic",
-     "label_de": "Pandemie"
+     "id": "hospital_services_and_infrastructure",
+     "label_en": "Hospital services and infrastructure",
+     "label_de": "Krankenhausversorgung und Infrastruktur"
     },
     {
-     "id": "care",
-     "label_en": "Care & hospitals",
-     "label_de": "Pflege & Kliniken"
+     "id": "healthcare_funding_and_organisation",
+     "label_en": "Healthcare funding and organisation",
+     "label_de": "Finanzierung und Organisation des Gesundheitswesens"
+    },
+    {
+     "id": "healthcare_accessibility",
+     "label_en": "Healthcare accessibility",
+     "label_de": "Zugang zur Gesundheitsversorgung"
+    },
+    {
+     "id": "healthcare_workforce",
+     "label_en": "Healthcare workforce",
+     "label_de": "Gesundheitspersonal"
+    },
+    {
+     "id": "pandemic_management_and_infection_control",
+     "label_en": "Pandemic management and infection control",
+     "label_de": "Pandemiebekämpfung und Infektionsschutz"
+    },
+    {
+     "id": "vaccination_policy",
+     "label_en": "Vaccination policy",
+     "label_de": "Impfpolitik"
+    },
+    {
+     "id": "mental_health",
+     "label_en": "Mental health",
+     "label_de": "Psychische Gesundheit"
+    },
+    {
+     "id": "elderly_and_long_term_care",
+     "label_en": "Elderly and long-term care",
+     "label_de": "Altenpflege und Langzeitpflege"
+    },
+    {
+     "id": "public_health_and_disease_prevention",
+     "label_en": "Public health and disease prevention",
+     "label_de": "Öffentliche Gesundheit und Krankheitsprävention"
+    },
+    {
+     "id": "pharmaceuticals_medical_research_and_health_technology",
+     "label_en": "Pharmaceuticals, medical research and health technology",
+     "label_de": "Arzneimittel, medizinische Forschung und Gesundheitstechnologie"
     }
    ]
   },
   {
-   "id": "environment",
-   "label_en": "Environment & Energy",
-   "label_de": "Umwelt & Energie",
-   "description": "Climate policy, energy supply.",
+   "id": "housing",
+   "label_en": "Housing",
+   "label_de": "Wohnen",
+   "description": "Policies concerning the availability, affordability, provision and regulation of residential accommodation.",
+   "ches_dimension": null,
+   "subtopics": [
+    {
+     "id": "housing_affordability_and_costs",
+     "label_en": "Housing affordability and costs",
+     "label_de": "Bezahlbarer Wohnraum und Wohnkosten"
+    },
+    {
+     "id": "rent_regulation_and_tenant_protection",
+     "label_en": "Rent regulation and tenant protection",
+     "label_de": "Mietpreisregulierung und Mieterschutz"
+    },
+    {
+     "id": "housing_construction_and_supply",
+     "label_en": "Housing construction and supply",
+     "label_de": "Wohnungsbau und Wohnraumangebot"
+    },
+    {
+     "id": "social_housing",
+     "label_en": "Social housing",
+     "label_de": "Sozialer Wohnungsbau"
+    },
+    {
+     "id": "housing_ownership_and_privatisation",
+     "label_en": "Housing ownership and privatisation",
+     "label_de": "Wohnungseigentum und Privatisierung"
+    },
+    {
+     "id": "housing_benefits_and_financial_support",
+     "label_en": "Housing benefits and financial support",
+     "label_de": "Wohngeld und finanzielle Unterstützung"
+    },
+    {
+     "id": "homeownership_and_housing_finance",
+     "label_en": "Homeownership and housing finance",
+     "label_de": "Wohneigentum und Immobilienfinanzierung"
+    },
+    {
+     "id": "sustainable_housing_and_energy_efficiency",
+     "label_en": "Sustainable housing and energy efficiency",
+     "label_de": "Nachhaltiges Wohnen und Energieeffizienz"
+    },
+    {
+     "id": "homelessness_and_housing_insecurity",
+     "label_en": "Homelessness and housing insecurity",
+     "label_de": "Wohnungslosigkeit und unsichere Wohnverhältnisse"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label_en": "Economy",
+   "label_de": "Wirtschaft",
+   "description": "Policies concerning economic activity, financial resources, employment and the distribution of wealth.",
+   "ches_dimension": "lrecon",
+   "subtopics": [
+    {
+     "id": "taxation_and_tax_reform",
+     "label_en": "Taxation and tax reform",
+     "label_de": "Besteuerung und Steuerreform"
+    },
+    {
+     "id": "inflation_and_cost_of_living",
+     "label_en": "Inflation and cost of living",
+     "label_de": "Inflation und Lebenshaltungskosten"
+    },
+    {
+     "id": "employment_and_labour_market",
+     "label_en": "Employment and labour market",
+     "label_de": "Beschäftigung und Arbeitsmarkt"
+    },
+    {
+     "id": "wages_and_working_conditions",
+     "label_en": "Wages and working conditions",
+     "label_de": "Löhne und Arbeitsbedingungen"
+    },
+    {
+     "id": "pensions_and_retirement",
+     "label_en": "Pensions and retirement",
+     "label_de": "Rente und Ruhestand"
+    },
+    {
+     "id": "welfare_and_social_security",
+     "label_en": "Welfare and social security",
+     "label_de": "Sozialleistungen und soziale Sicherheit"
+    },
+    {
+     "id": "public_debt_and_fiscal_policy",
+     "label_en": "Public debt and fiscal policy",
+     "label_de": "Staatsverschuldung und Finanzpolitik"
+    },
+    {
+     "id": "government_spending_and_investment",
+     "label_en": "Government spending and investment",
+     "label_de": "Staatsausgaben und öffentliche Investitionen"
+    },
+    {
+     "id": "economic_growth_and_recession",
+     "label_en": "Economic growth and recession",
+     "label_de": "Wirtschaftswachstum und Rezession"
+    },
+    {
+     "id": "industrial_policy_and_competitiveness",
+     "label_en": "Industrial policy and competitiveness",
+     "label_de": "Industriepolitik und Wettbewerbsfähigkeit"
+    },
+    {
+     "id": "business_regulation_and_bureaucracy",
+     "label_en": "Business regulation and bureaucracy",
+     "label_de": "Unternehmensregulierung und Bürokratie"
+    },
+    {
+     "id": "international_trade_and_economic_relations",
+     "label_en": "International trade and economic relations",
+     "label_de": "Internationaler Handel und Wirtschaftsbeziehungen"
+    },
+    {
+     "id": "poverty_and_economic_inequality",
+     "label_en": "Poverty and economic inequality",
+     "label_de": "Armut und wirtschaftliche Ungleichheit"
+    },
+    {
+     "id": "energy_prices_and_economic_relief",
+     "label_en": "Energy prices and economic relief",
+     "label_de": "Energiepreise und finanzielle Entlastung"
+    },
+    {
+     "id": "agricultural_economics",
+     "label_en": "Agricultural economics",
+     "label_de": "Agrarwirtschaft"
+    },
+    {
+     "id": "market_regulation_and_competition",
+     "label_en": "Market regulation and competition",
+     "label_de": "Marktregulierung und Wettbewerb"
+    }
+   ]
+  },
+  {
+   "id": "climate_and_environment",
+   "label_en": "Climate and environment",
+   "label_de": "Klima und Umwelt",
+   "description": "Policies concerning climate change, energy production, environmental protection and ecological sustainability.",
    "ches_dimension": "environment",
    "subtopics": [
     {
-     "id": "climate",
-     "label_en": "Climate",
-     "label_de": "Klima"
+     "id": "climate_policy_and_agreements",
+     "label_en": "Climate policy and agreements",
+     "label_de": "Klimapolitik und Klimaabkommen"
     },
     {
-     "id": "energy",
-     "label_en": "Energy supply",
-     "label_de": "Energieversorgung"
+     "id": "carbon_pricing_and_emissions_reduction",
+     "label_en": "Carbon pricing and emissions reduction",
+     "label_de": "CO2-Bepreisung und Emissionsreduktion"
+    },
+    {
+     "id": "renewable_energy_and_infrastructure",
+     "label_en": "Renewable energy and infrastructure",
+     "label_de": "Erneuerbare Energien und Infrastruktur"
+    },
+    {
+     "id": "nuclear_energy",
+     "label_en": "Nuclear energy",
+     "label_de": "Kernenergie"
+    },
+    {
+     "id": "fossil_fuels_and_energy_security",
+     "label_en": "Fossil fuels and energy security",
+     "label_de": "Fossile Brennstoffe und Energiesicherheit"
+    },
+    {
+     "id": "sustainable_transport_and_mobility",
+     "label_en": "Sustainable transport and mobility",
+     "label_de": "Nachhaltiger Verkehr und Mobilität"
+    },
+    {
+     "id": "sustainable_buildings_and_heating",
+     "label_en": "Sustainable buildings and heating",
+     "label_de": "Nachhaltige Gebäude und Heizung"
+    },
+    {
+     "id": "industrial_decarbonisation_and_green_technology",
+     "label_en": "Industrial decarbonisation and green technology",
+     "label_de": "Industrielle Dekarbonisierung und grüne Technologien"
+    },
+    {
+     "id": "sustainable_agriculture_and_food",
+     "label_en": "Sustainable agriculture and food",
+     "label_de": "Nachhaltige Landwirtschaft und Ernährung"
+    },
+    {
+     "id": "animal_welfare",
+     "label_en": "Animal welfare",
+     "label_de": "Tierwohl"
+    },
+    {
+     "id": "environmental_protection_and_biodiversity",
+     "label_en": "Environmental protection and biodiversity",
+     "label_de": "Umweltschutz und Biodiversität"
+    },
+    {
+     "id": "climate_impacts_and_adaptation",
+     "label_en": "Climate impacts and adaptation",
+     "label_de": "Klimafolgen und Klimaanpassung"
+    },
+    {
+     "id": "climate_justice_and_social_equity",
+     "label_en": "Climate justice and social equity",
+     "label_de": "Klimagerechtigkeit und soziale Gerechtigkeit"
+    },
+    {
+     "id": "climate_activism_and_public_acceptance",
+     "label_en": "Climate activism and public acceptance",
+     "label_de": "Klimaaktivismus und öffentliche Akzeptanz"
     }
    ]
   },
   {
-   "id": "security",
-   "label_en": "Security & Defence",
-   "label_de": "Sicherheit & Verteidigung",
-   "description": "The war in Ukraine, the armed forces.",
+   "id": "education",
+   "label_en": "Education",
+   "label_de": "Bildung",
+   "description": "Policies concerning the provision, accessibility, quality and organisation of education.",
    "ches_dimension": null,
    "subtopics": [
     {
-     "id": "ukraine",
-     "label_en": "War in Ukraine",
-     "label_de": "Krieg in der Ukraine"
+     "id": "school_education_and_educational_standards",
+     "label_en": "School education and educational standards",
+     "label_de": "Schulbildung und Bildungsstandards"
     },
     {
-     "id": "bundeswehr",
-     "label_en": "Armed forces",
-     "label_de": "Bundeswehr"
-    }
-   ]
-  },
-  {
-   "id": "social",
-   "label_en": "Social Affairs",
-   "label_de": "Soziales",
-   "description": "Housing, pensions, social benefits.",
-   "ches_dimension": "redistribution",
-   "subtopics": [
-    {
-     "id": "housing",
-     "label_en": "Housing",
-     "label_de": "Wohnen"
+     "id": "higher_education_and_universities",
+     "label_en": "Higher education and universities",
+     "label_de": "Hochschulbildung und Universitäten"
     },
     {
-     "id": "pensions",
-     "label_en": "Pensions",
-     "label_de": "Rente"
+     "id": "early_childhood_education_and_childcare",
+     "label_en": "Early childhood education and childcare",
+     "label_de": "Frühkindliche Bildung und Kinderbetreuung"
+    },
+    {
+     "id": "vocational_education_and_training",
+     "label_en": "Vocational education and training",
+     "label_de": "Berufliche Aus- und Weiterbildung"
+    },
+    {
+     "id": "educational_funding_and_financial_support",
+     "label_en": "Educational funding and financial support",
+     "label_de": "Bildungsfinanzierung und finanzielle Unterstützung"
+    },
+    {
+     "id": "educational_equality_and_accessibility",
+     "label_en": "Educational equality and accessibility",
+     "label_de": "Bildungsgerechtigkeit und Bildungszugang"
+    },
+    {
+     "id": "teachers_and_educational_workforce",
+     "label_en": "Teachers and educational workforce",
+     "label_de": "Lehrkräfte und pädagogisches Personal"
+    },
+    {
+     "id": "digital_education_and_infrastructure",
+     "label_en": "Digital education and infrastructure",
+     "label_de": "Digitale Bildung und Infrastruktur"
+    },
+    {
+     "id": "educational_integration_and_language_support",
+     "label_en": "Educational integration and language support",
+     "label_de": "Bildungsintegration und Sprachförderung"
+    },
+    {
+     "id": "education_during_the_pandemic",
+     "label_en": "Education during the pandemic",
+     "label_de": "Bildung während der Pandemie"
     }
    ]
   }
@@ -130,26 +409,20 @@
   {
    "id": "immigrate_policy",
    "label": "Immigration policy",
-   "low_label": "More open",
-   "high_label": "More restrictive"
+   "low_label": "Liberal immigration policy",
+   "high_label": "Restrictive immigration policy"
+  },
+  {
+   "id": "lrecon",
+   "label": "Economic ideology (left–right)",
+   "low_label": "Economic left",
+   "high_label": "Economic right"
   },
   {
    "id": "environment",
    "label": "Environment vs growth",
    "low_label": "Environment first",
    "high_label": "Growth first"
-  },
-  {
-   "id": "lrecon",
-   "label": "Economic left–right",
-   "low_label": "Economic left",
-   "high_label": "Economic right"
-  },
-  {
-   "id": "redistribution",
-   "label": "Redistribution",
-   "low_label": "For redistribution",
-   "high_label": "Against redistribution"
   }
  ]
 }
