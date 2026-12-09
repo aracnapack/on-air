@@ -3,95 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>On Air</title>
+<title>On Air: German political interviews, 2020–2024</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#home">On Air</a>
-  <nav>
-    <a href="#home" data-view="home">Home</a>
-    <a href="#explore" data-view="explore">Explore</a>
-    <a href="#trends" data-view="trends">Trends</a>
-    <a href="#overton" data-view="overton">Overton view</a>
-    <a href="#about" data-view="about">About</a>
-  </nav>
+  <div class="top-inner">
+    <a class="brand" href="#home"><span class="lamp" aria-hidden="true"></span>On Air</a>
+    <nav aria-label="Main">
+      <a href="#home" data-view="home">Home</a>
+      <a href="#explore" data-view="explore">Explore</a>
+      <a href="#trends" data-view="trends">Trends</a>
+      <a href="#overton" data-view="overton">Overton view</a>
+      <a href="#about" data-view="about">About</a>
+    </nav>
+  </div>
 </header>
-<div class="banner" id="banner">Work in progress: topic tags are being added, and party positions in the Overton view are placeholders until the CHES data is in.</div>
+<div class="banner" id="banner">Work in progress: topic tags are still being added, and party positions in the Overton view are placeholders until the CHES data is in.</div>
 
 <main>
   <!-- HOME -->
   <section id="view-home" class="view">
-    <h1 class="hero">What German politicians said on TV, 2020–2024</h1>
-    <p class="lead">7,299 speaker turns from 99 interviews with 30 politicians, organised by topic, party, format and year. Pick where you want to start.</p>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>What German politicians said on TV, 2020–2024</h1>
+        <p class="lead">Read, search and compare 99 long-form interviews with 30 politicians from eight parties, one answer at a time.</p>
+        <dl class="facts">
+          <div><dt>7,299</dt><dd>speaker turns</dd></div>
+          <div><dt>99</dt><dd>interviews</dd></div>
+          <div><dt>5</dt><dd>TV formats</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-quote">
+        <div id="hero-quote"></div>
+        <button id="hero-next" class="link">Show another answer</button>
+      </figure>
+    </div>
+
+    <h2 class="paths-title">Where do you want to start?</h2>
     <div class="paths">
-      <div class="path">
-        <h2>Explore a topic</h2>
-        <p>Not sure what you're looking for? Start from a political topic and see what different politicians said about it.</p>
+      <section class="path">
+        <h3>Explore a topic</h3>
+        <p>Not sure what you're looking for? Pick a topic and read what different politicians said about it.</p>
         <div id="home-topics" class="topic-btns"></div>
-      </div>
-      <div class="path">
-        <h2>Find something you heard</h2>
-        <p>Remember a discussion but not the details? Search by keyword in German or English, then narrow by format or year.</p>
-        <form id="home-search"><input id="home-q" type="search" placeholder="e.g. Wohnungsbau, Bürgergeld, heat pump…"><button class="btn">Search</button></form>
-      </div>
-      <div class="path">
-        <h2>Compare how the debate changed</h2>
-        <p>See which topics got airtime each year, which parties spoke about them, and how wide the range of positions was.</p>
-        <div class="topic-btns"><a class="tbtn" href="#trends">Topic trends over time</a><a class="tbtn" href="#overton">Overton view</a></div>
-      </div>
+      </section>
+      <section class="path">
+        <h3>Find something you heard</h3>
+        <p>Remember a discussion but not the details? Search in German or English, then narrow it down by programme or year.</p>
+        <form id="home-search" role="search"><label class="sr" for="home-q">Search the transcripts</label><input id="home-q" type="search" placeholder="Mietpreisbremse, heat pumps, Bürgergeld…"><button class="btn">Search</button></form>
+      </section>
+      <section class="path">
+        <h3>See how the debate changed</h3>
+        <p>Which parties got the most airtime each year, which topics dominated, and how wide the range of positions was.</p>
+        <div class="topic-btns"><a class="tbtn" href="#trends">Airtime over time</a><a class="tbtn" href="#overton">Overton view</a></div>
+      </section>
     </div>
   </section>
 
   <!-- EXPLORE -->
   <section id="view-explore" class="view">
-    <aside class="facets">
-      <input id="q" type="search" placeholder="Search transcripts…">
+    <aside class="facets" aria-label="Filters">
+      <label class="sr" for="q">Search the transcripts</label>
+      <input id="q" type="search" placeholder="Search the transcripts">
       <div class="facet"><h3>Topic</h3><div id="f-topic"></div></div>
       <div class="facet"><h3>Party</h3><div id="f-party"></div></div>
-      <div class="facet"><h3>Format</h3><div id="f-format"></div></div>
-      <div class="facet"><h3>Year</h3><div id="f-year"></div></div>
+      <div class="facet"><h3>Programme</h3><div id="f-format"></div></div>
+      <div class="facet"><h3>Year</h3><div id="f-year" class="years"></div></div>
       <div class="facet">
-        <h3>Topic confidence ≥ <span id="conf-val">0.5</span></h3>
-        <input id="conf" type="range" min="0" max="0.95" step="0.05" value="0.5">
+        <h3>Only show topic tags the classifier is at least <span id="conf-val">0.50</span> sure of</h3>
+        <input id="conf" type="range" min="0" max="0.95" step="0.05" value="0.5" aria-label="Minimum topic confidence">
       </div>
-      <label class="check"><input id="f-int" type="checkbox"> Include interviewer questions</label>
+      <label class="check"><input id="f-int" type="checkbox"> Also show interviewers' questions</label>
       <button id="reset" class="link">Clear all filters</button>
     </aside>
     <div class="results">
-      <div class="results-head"><span id="count"></span><label id="lang-wrap" hidden>Show <select id="lang"><option value="de">German original</option><option value="en">English translation</option></select></label></div>
+      <div class="results-head"><span id="count"></span><label id="lang-wrap" hidden>Read in <select id="lang"><option value="de">German (original)</option><option value="en">English (translation)</option></select></label></div>
       <div id="list"></div>
-      <button id="more" class="more">Show more</button>
+      <button id="more" class="more">Show more answers</button>
     </div>
   </section>
 
   <!-- TRENDS -->
-  <section id="view-trends" class="view">
-    <h1>Which topics got airtime, year by year</h1>
-    <p class="lead">Share of politicians' speaking time (in words) per topic. Pick a topic to highlight it, and narrow by party or format.</p>
+  <section id="view-trends" class="view narrow">
+    <h1>Who got airtime, year by year</h1>
+    <p class="lead">Each bar is one year of interviews, split by how many words each party's politicians spoke.</p>
+    <div class="controls">
+      <label>Programme <select id="t-format"></select></label>
+    </div>
+    <div id="party-chart" class="chart"></div>
+
+    <h2 class="sub-h">Which topics got airtime</h2>
+    <p class="lead">Each topic's share of politicians' words per year. Pick a topic to highlight it.</p>
     <div class="controls">
       <label>Highlight <select id="t-topic"></select></label>
       <label>Party <select id="t-party"></select></label>
-      <label>Format <select id="t-format"></select></label>
     </div>
     <div id="trends-chart" class="chart"></div>
   </section>
 
   <!-- OVERTON -->
-  <section id="view-overton" class="view">
+  <section id="view-overton" class="view narrow-wide">
     <h1>Overton view</h1>
-    <p class="lead">For one topic, each year is a row. Each party that spoke about the topic sits at its position on that issue and is sized by its airtime. The shaded band is the window: the range of positions that got a hearing that year.</p>
+    <p class="lead">Pick a topic. Each year is a row, and each party that spoke about it sits at its position on the issue, sized by how much airtime it got. The grey band is the window: the range of positions that got a hearing that year.</p>
     <div class="controls">
       <label>Topic <select id="o-topic"></select></label>
-      <label>Format <select id="o-format"></select></label>
+      <label>Programme <select id="o-format"></select></label>
     </div>
     <div class="overton-wrap">
       <div id="overton-chart" class="chart"></div>
       <aside class="explain">
         <h3>How to read this</h3>
-        <p>Positions come from the Chapel Hill Expert Survey (CHES), which rates parties, not individual politicians. A party's dot shows where the party stands in general, not what was said in a particular interview.</p>
-        <p>A party is inside the window if it got at least 5% of the airtime on this topic that year. The blue tick marks the airtime-weighted middle of the debate.</p>
-        <p>Topics without a matching CHES issue (e.g. Health) can't be shown here.</p>
+        <p>Positions come from the Chapel Hill Expert Survey (CHES), which rates parties, not individual politicians. A dot shows where the party stands in general, not what was said in a particular interview.</p>
+        <p>A party counts as inside the window if it got at least 5% of the airtime on the topic that year. The dark tick marks the airtime-weighted middle of the debate.</p>
+        <p>Health, Housing and Education have no matching CHES scale, so they can't be shown here.</p>
       </aside>
     </div>
   </section>
@@ -99,24 +126,27 @@
   <!-- ABOUT -->
   <section id="view-about" class="view prose">
     <h1>About On Air</h1>
-    <p>On Air is a searchable archive of German political TV interviews, organised by topic, speaker and party. It is built on the PolInterviews dataset (Birkenmaier et al., 2025): transcripts of 99 interviews with 30 senior German politicians, broadcast between 2020 and 2024, cleaned and merged into 7,299 speaker turns with English translations.</p>
+    <p>On Air is a searchable archive of German political TV interviews, organised by topic, speaker and party. It is built on the PolInterviews dataset (Birkenmaier et al., 2025): 99 interviews with 30 senior German politicians, broadcast between 2020 and 2024 and transcribed from YouTube. We cleaned and merged the transcripts into 7,299 speaker turns, each with an English translation.</p>
     <h2>How the content is organised</h2>
     <ul>
-      <li><strong>Topics:</strong> a two-level SKOS controlled vocabulary: 6 main topics and 70 subtopics, with English and German labels. Every speaker turn is tagged automatically with one or more topics, each with a confidence score.</li>
+      <li><strong>Topics:</strong> a two-level SKOS controlled vocabulary of 6 main topics and 70 subtopics, with English and German labels. Each answer is tagged automatically with one or more topics, each with a confidence score.</li>
       <li><strong>Speakers and parties:</strong> politicians are identified by their Wikidata IDs and linked to their party.</li>
-      <li><strong>Party positions:</strong> taken from the Chapel Hill Expert Survey, 2019 and 2024 waves.</li>
+      <li><strong>Party positions:</strong> from the Chapel Hill Expert Survey, 2019 and 2024 waves.</li>
+      <li><strong>Colour:</strong> colour on this site only ever means a party.</li>
     </ul>
     <h2>Site map</h2>
     <ul>
-      <li><a href="#explore">Explore</a>: search and filter transcript segments</li>
-      <li><a href="#trends">Trends</a>: topic airtime per year</li>
-      <li><a href="#overton">Overton view</a>: range of party positions heard per topic and year</li>
+      <li><a href="#home">Home</a>: three ways in, one for each kind of visitor</li>
+      <li><a href="#explore">Explore</a>: search and filter answers by topic, party, programme and year; compare answers side by side</li>
+      <li><a href="#trends">Trends</a>: airtime per party and per topic, year by year</li>
+      <li><a href="#overton">Overton view</a>: the range of party positions heard per topic and year</li>
       <li>About: this page</li>
     </ul>
   </section>
 </main>
+
 <div id="tray" class="tray" hidden><span id="tray-n"></span><button id="tray-open" class="btn">Compare side by side</button><button id="tray-clear" class="link">Clear</button></div>
-<div id="compare" class="overlay" hidden><div class="panel"><div class="panel-head"><h2>Side-by-side comparison</h2><button id="compare-close" class="link">Close</button></div><div id="compare-grid" class="cgrid"></div></div></div>
+<div id="compare" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="cmp-h"><div class="panel"><div class="panel-head"><h2 id="cmp-h">Side by side</h2><button id="compare-close" class="link">Close</button></div><div id="compare-grid" class="cgrid"></div></div></div>
 <script src="app.js"></script>
 </body>
 </html>
