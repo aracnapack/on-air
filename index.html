@@ -8,17 +8,41 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#explore">On Air</a>
+  <a class="brand" href="#home">On Air</a>
   <nav>
+    <a href="#home" data-view="home">Home</a>
     <a href="#explore" data-view="explore">Explore</a>
     <a href="#trends" data-view="trends">Trends</a>
     <a href="#overton" data-view="overton">Overton view</a>
     <a href="#about" data-view="about">About</a>
   </nav>
 </header>
-<div class="banner" id="banner">Prototype running on dummy data. Text, speakers and party positions are placeholders.</div>
+<div class="banner" id="banner">Work in progress: topic tags are being added, and party positions in the Overton view are placeholders until the CHES data is in.</div>
 
 <main>
+  <!-- HOME -->
+  <section id="view-home" class="view">
+    <h1 class="hero">What German politicians said on TV, 2020–2024</h1>
+    <p class="lead">7,299 speaker turns from 99 interviews with 30 politicians, organised by topic, party, format and year. Pick where you want to start.</p>
+    <div class="paths">
+      <div class="path">
+        <h2>Explore a topic</h2>
+        <p>Not sure what you're looking for? Start from a political topic and see what different politicians said about it.</p>
+        <div id="home-topics" class="topic-btns"></div>
+      </div>
+      <div class="path">
+        <h2>Find something you heard</h2>
+        <p>Remember a discussion but not the details? Search by keyword in German or English, then narrow by format or year.</p>
+        <form id="home-search"><input id="home-q" type="search" placeholder="e.g. Wohnungsbau, Bürgergeld, heat pump…"><button class="btn">Search</button></form>
+      </div>
+      <div class="path">
+        <h2>Compare how the debate changed</h2>
+        <p>See which topics got airtime each year, which parties spoke about them, and how wide the range of positions was.</p>
+        <div class="topic-btns"><a class="tbtn" href="#trends">Topic trends over time</a><a class="tbtn" href="#overton">Overton view</a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- EXPLORE -->
   <section id="view-explore" class="view">
     <aside class="facets">
@@ -35,7 +59,7 @@
       <button id="reset" class="link">Clear all filters</button>
     </aside>
     <div class="results">
-      <div class="results-head"><span id="count"></span></div>
+      <div class="results-head"><span id="count"></span><label id="lang-wrap" hidden>Show <select id="lang"><option value="de">German original</option><option value="en">English translation</option></select></label></div>
       <div id="list"></div>
       <button id="more" class="more">Show more</button>
     </div>
@@ -75,10 +99,10 @@
   <!-- ABOUT -->
   <section id="view-about" class="view prose">
     <h1>About On Air</h1>
-    <p>On Air is a searchable archive of German political TV interviews, organised by topic, speaker and party. It is built on the PolInterviews dataset (Birkenmaier et al., 2025): transcripts of 99 interviews with 33 senior politicians, broadcast between 2020 and 2024.</p>
+    <p>On Air is a searchable archive of German political TV interviews, organised by topic, speaker and party. It is built on the PolInterviews dataset (Birkenmaier et al., 2025): transcripts of 99 interviews with 30 senior German politicians, broadcast between 2020 and 2024, cleaned and merged into 7,299 speaker turns with English translations.</p>
     <h2>How the content is organised</h2>
     <ul>
-      <li><strong>Topics:</strong> a two-level controlled vocabulary (SKOS), derived from IPTC Media Topics. Every speaker turn is tagged automatically with one or more topics, each with a confidence score.</li>
+      <li><strong>Topics:</strong> a two-level SKOS controlled vocabulary: 6 main topics and 70 subtopics, with English and German labels. Every speaker turn is tagged automatically with one or more topics, each with a confidence score.</li>
       <li><strong>Speakers and parties:</strong> politicians are identified by their Wikidata IDs and linked to their party.</li>
       <li><strong>Party positions:</strong> taken from the Chapel Hill Expert Survey, 2019 and 2024 waves.</li>
     </ul>
@@ -91,6 +115,8 @@
     </ul>
   </section>
 </main>
+<div id="tray" class="tray" hidden><span id="tray-n"></span><button id="tray-open" class="btn">Compare side by side</button><button id="tray-clear" class="link">Clear</button></div>
+<div id="compare" class="overlay" hidden><div class="panel"><div class="panel-head"><h2>Side-by-side comparison</h2><button id="compare-close" class="link">Close</button></div><div id="compare-grid" class="cgrid"></div></div></div>
 <script src="app.js"></script>
 </body>
 </html>

@@ -2,23 +2,30 @@
 // Data format: see DATA_FORMAT.md. No libraries, no build step.
 
 const S = { turns: [], topics: [], dims: [], positions: [], shown: 50 };
-const F = { q: '', topic: new Set(), party: new Set(), format: new Set(), year: new Set(), conf: 0.5, interviewers: false };
+const F = { q: '', topic: new Set(), subtopic: new Set(), party: new Set(), format: new Set(), year: new Set(), conf: 0.5, interviewers: false, lang: 'de' };
+const PINS = [];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const uniq = arr => [...new Set(arr)].filter(x => x != null).sort();
 const topicLabel = id => (S.topics.find(t => t.id === id) || {}).label_en || id;
+const SUB = {};
+const subLabel = id => SUB[id] || id;
+const textOf = t => (F.lang === 'en' && t.text_en) ? t.text_en : t.text;
 const mmss = s => s == null ? '' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
 async function load() {
   const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
-  const [turns, vocab, positions] = await Promise.all([get('data/turns.json'), get('data/topics.json'), get('data/positions.json')]);
+  // turns are split in two files (GitHub's web upload limit); add more parts here if needed
+  const [t1, t2, vocab, positions] = await Promise.all([get('data/turns-1.json'), get('data/turns-2.json'), get('data/topics.json'), get('data/positions.json')]);
+  const turns = t1.concat(t2);
   S.turns = turns; S.topics = vocab.topics; S.dims = vocab.dimensions; S.positions = positions;
-  initExplore(); initTrends(); initOverton();
+  S.topics.forEach(t => (t.subtopics || []).forEach(x => SUB[x.id] = x.label_en));
+  initExplore(); initTrends(); initOverton(); initHome();
   window.addEventListener('hashchange', route); route();
 }
 
 function route() {
-  const v = (location.hash || '#explore').slice(1);
+  const v = (location.hash || '#home').slice(1);
   document.querySelectorAll('.view').forEach(el => el.classList.toggle('active', el.id === 'view-' + v));
   document.querySelectorAll('nav a').forEach(a => a.classList.toggle('active', a.dataset.view === v));
   if (v === 'trends') drawTrends();
@@ -33,7 +40,22 @@ function checkbox(set, value, label, count, cls = '') {
 function initExplore() {
   const pol = S.turns.filter(t => t.role === 'politician');
   const n = (key, v) => pol.filter(t => String(t[key]) === String(v)).length;
-  $('f-topic').innerHTML = S.topics.map(t => checkbox('topic', t.id, t.label_en, pol.filter(x => x.topics.some(y => y.topic === t.id)).length)).join('');
+  $('f-topic').innerHTML = S.topics.map(t => {
+    const n = pol.filter(x => x.topics.some(y => y.topic === t.id)).length;
+    const subs = (t.subtopics || []).map(st => checkbox('subtopic', st.id, st.label_en, pol.filter(x => x.topics.some(y => y.subtopic === st.id)).length, 'sub')).join('');
+    return `<div class="tgroup"><div class="trow">${subs ? `<button class="tog" data-tog aria-label="Show subtopics">▸</button>` : '<span class="tog-sp"></span>'}${checkbox('topic', t.id, t.label_en, n)}</div><div class="subs" hidden>${subs}</div></div>`;
+  }).join('');
+  $('f-topic').addEventListener('click', e => {
+    const b = e.target.closest('[data-tog]'); if (!b) return;
+    const box = b.closest('.tgroup').querySelector('.subs'); box.hidden = !box.hidden; b.textContent = box.hidden ? '▸' : '▾';
+  });
+  if (S.turns.some(t => t.text_en)) {
+    $('lang-wrap').hidden = false;
+    $('lang').addEventListener('change', e => { F.lang = e.target.value; renderList(); renderCompare(); });
+  }
+  $('tray-open').addEventListener('click', () => { $('compare').hidden = false; renderCompare(); });
+  $('tray-clear').addEventListener('click', () => { PINS.length = 0; renderList(); renderTray(); });
+  $('compare-close').addEventListener('click', () => { $('compare').hidden = true; });
   $('f-party').innerHTML = uniq(pol.map(t => t.party)).map(p => checkbox('party', p, p, n('party', p))).join('');
   $('f-format').innerHTML = uniq(S.turns.map(t => t.format)).map(f => checkbox('format', f, f, n('format', f))).join('');
   $('f-year').innerHTML = uniq(S.turns.map(t => t.year)).map(y => checkbox('year', y, y, n('year', y))).join('');
@@ -48,12 +70,18 @@ function initExplore() {
   $('conf').addEventListener('input', e => { F.conf = +e.target.value; $('conf-val').textContent = F.conf.toFixed(2); renderList(); });
   $('more').addEventListener('click', () => { S.shown += 50; renderList(); });
   $('reset').addEventListener('click', () => {
-    ['topic', 'party', 'format', 'year'].forEach(k => F[k].clear());
+    ['topic', 'subtopic', 'party', 'format', 'year'].forEach(k => F[k].clear());
     F.q = ''; $('q').value = ''; F.interviewers = false; $('f-int').checked = false;
     document.querySelectorAll('.facets input[type=checkbox]').forEach(c => c.checked = false);
     renderList();
   });
   $('list').addEventListener('click', e => {
+    const pin = e.target.closest('[data-pin]');
+    if (pin) {
+      const id = pin.dataset.pin, i = PINS.indexOf(id);
+      if (i >= 0) PINS.splice(i, 1); else if (PINS.length < 4) PINS.push(id);
+      renderList(); renderTray(); return;
+    }
     const chip = e.target.closest('.chip'); if (!chip) return;
     F.topic.clear(); F.topic.add(chip.dataset.topic);
     document.querySelectorAll('[data-set=topic]').forEach(c => c.checked = F.topic.has(c.value));
@@ -64,12 +92,12 @@ function initExplore() {
 
 function matches(t) {
   if (!F.interviewers && t.role !== 'politician') return false;
-  const tops = t.topics.filter(x => x.confidence >= F.conf).map(x => x.topic);
-  if (F.topic.size && !tops.some(x => F.topic.has(x))) return false;
+  const kept = t.topics.filter(x => x.confidence >= F.conf);
+  if ((F.topic.size || F.subtopic.size) && !kept.some(x => F.topic.has(x.topic) || F.subtopic.has(x.subtopic))) return false;
   if (F.party.size && !F.party.has(String(t.party))) return false;
   if (F.format.size && !F.format.has(t.format)) return false;
   if (F.year.size && !F.year.has(String(t.year))) return false;
-  if (F.q && !(`${t.text} ${t.speaker} ${t.party || ''}`).toLowerCase().includes(F.q)) return false;
+  if (F.q && !(`${t.text} ${t.text_en || ''} ${t.speaker} ${t.party || ''}`).toLowerCase().includes(F.q)) return false;
   return true;
 }
 
@@ -77,16 +105,53 @@ function renderList() {
   const hits = S.turns.filter(matches).sort((a, b) => b.year - a.year || a.turn_id.localeCompare(b.turn_id));
   $('count').textContent = `${hits.length} segment${hits.length === 1 ? '' : 's'}`;
   $('list').innerHTML = hits.slice(0, S.shown).map(t => {
-    const chips = t.topics.map(x => `<span class="chip${x.confidence < F.conf ? ' low' : ''}" data-topic="${x.topic}">${esc(topicLabel(x.topic))} <span class="c">${Math.round(x.confidence * 100)}%</span></span>`).join('');
-    const watch = t.video_url
-      ? `<a class="watch" target="_blank" rel="noopener" href="${esc(t.video_url)}#t=${t.start_seconds || 0}">Watch from ${mmss(t.start_seconds)} ↗</a>`
-      : `<span class="watch off">Video link to come · ${mmss(t.start_seconds)}</span>`;
+    const chips = chipsOf(t);
+    const watch = watchOf(t);
     return `<article class="card${t.role !== 'politician' ? ' int' : ''}">
-      <div class="meta"><strong>${esc(t.speaker)}</strong>${t.party ? ' · ' + esc(t.party) : ''} · ${esc(t.format)} · ${t.year}</div>
-      <p>${esc(t.text)}</p>
+      <div class="meta"><strong>${esc(t.speaker)}</strong>${t.party ? ' · ' + esc(t.party) : ''} · ${esc(t.format)} · ${t.year}${t.role === 'politician' ? `<button class="pin${PINS.includes(t.turn_id) ? ' on' : ''}" data-pin="${esc(t.turn_id)}">${PINS.includes(t.turn_id) ? '✓ Comparing' : '+ Compare'}</button>` : ''}</div>
+      <p>${esc(textOf(t))}</p>
       <div class="chips">${chips}${watch}</div></article>`;
   }).join('') || '<div class="empty">No segments match these filters.</div>';
   $('more').style.display = hits.length > S.shown ? 'block' : 'none';
+}
+
+function chipsOf(t) {
+  return t.topics.map(x => `<span class="chip${x.confidence < F.conf ? ' low' : ''}" data-topic="${x.topic}">${esc(topicLabel(x.topic))}${x.subtopic ? ' › ' + esc(subLabel(x.subtopic)) : ''} <span class="c">${Math.round(x.confidence * 100)}%</span></span>`).join('');
+}
+function watchOf(t) {
+  if (!t.video_url) return `<span class="watch off">${t.start_seconds != null ? 'at ' + mmss(t.start_seconds) : 'no timestamp'}</span>`;
+  const sep = t.video_url.includes('?') ? '&' : '?';
+  const url = /youtu/.test(t.video_url) ? `${t.video_url}${sep}t=${t.start_seconds || 0}s` : `${t.video_url}#t=${t.start_seconds || 0}`;
+  return `<a class="watch" target="_blank" rel="noopener" href="${esc(url)}">Watch from ${mmss(t.start_seconds)} ↗</a>`;
+}
+function renderTray() {
+  $('tray').hidden = PINS.length === 0;
+  $('tray-n').textContent = `${PINS.length} selected for comparison${PINS.length >= 4 ? ' (max 4)' : ''}`;
+  $('tray-open').disabled = PINS.length < 2;
+}
+function renderCompare() {
+  if ($('compare').hidden) return;
+  const ts = PINS.map(id => S.turns.find(t => t.turn_id === id)).filter(Boolean);
+  $('compare-grid').style.gridTemplateColumns = `repeat(${Math.max(ts.length, 1)}, minmax(0, 1fr))`;
+  $('compare-grid').innerHTML = ts.map(t => `<article class="card">
+    <div class="meta"><strong>${esc(t.speaker)}</strong>${t.party ? ' · ' + esc(t.party) : ''}<br>${esc(t.format)} · ${t.year}</div>
+    <p>${esc(textOf(t))}</p><div class="chips">${chipsOf(t)}</div><div class="chips" style="margin-top:8px">${watchOf(t)}</div></article>`).join('');
+}
+
+function initHome() {
+  $('home-topics').innerHTML = S.topics.map(t => `<button class="tbtn" data-home-topic="${t.id}">${esc(t.label_en)}</button>`).join('');
+  $('home-topics').addEventListener('click', e => {
+    const b = e.target.closest('[data-home-topic]'); if (!b) return;
+    F.topic.clear(); F.subtopic.clear(); F.topic.add(b.dataset.homeTopic);
+    document.querySelectorAll('[data-set=topic]').forEach(c => c.checked = F.topic.has(c.value));
+    const g = document.querySelector(`[data-set=topic][value="${b.dataset.homeTopic}"]`)?.closest('.tgroup');
+    if (g) { g.querySelector('.subs').hidden = false; const tg = g.querySelector('[data-tog]'); if (tg) tg.textContent = '▾'; }
+    S.shown = 50; renderList(); location.hash = '#explore';
+  });
+  $('home-search').addEventListener('submit', e => {
+    e.preventDefault(); F.q = $('home-q').value.trim().toLowerCase(); $('q').value = $('home-q').value;
+    S.shown = 50; renderList(); location.hash = '#explore';
+  });
 }
 
 /* ---------------- shared ---------------- */
