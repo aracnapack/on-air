@@ -167,19 +167,25 @@ function heroQuote() {
     <p class="hq-de" lang="de">${esc(t.text)}</p>
     <p class="hq-who"><span class="name">${esc(t.speaker)}</span> <span class="pty">${esc(t.party || '')}</span><br><span class="src">${esc(t.format)}, ${t.year}, at ${mmss(t.start_seconds)}</span></p>`;
 }
+function clearFilters() {
+  ['topic', 'subtopic', 'party', 'format', 'year'].forEach(k => F[k].clear());
+  F.q = ''; $('q').value = ''; F.interviewers = false; $('f-int').checked = false;
+  document.querySelectorAll('.facets input[type=checkbox]').forEach(c => c.checked = false);
+  window.scrollTo(0, 0);
+}
 function initHome() {
   heroQuote(); $('hero-next').addEventListener('click', heroQuote);
   $('home-topics').innerHTML = S.topics.map(t => `<button class="tbtn" data-home-topic="${t.id}">${esc(t.label_en)}</button>`).join('');
   $('home-topics').addEventListener('click', e => {
     const b = e.target.closest('[data-home-topic]'); if (!b) return;
-    F.topic.clear(); F.subtopic.clear(); F.topic.add(b.dataset.homeTopic);
+    clearFilters(); F.topic.add(b.dataset.homeTopic);
     document.querySelectorAll('[data-set=topic]').forEach(c => c.checked = F.topic.has(c.value));
     const g = document.querySelector(`[data-set=topic][value="${b.dataset.homeTopic}"]`)?.closest('.tgroup');
     if (g) { g.querySelector('.subs').hidden = false; const tg = g.querySelector('[data-tog]'); if (tg) tg.textContent = '▾'; }
     S.shown = 50; renderList(); location.hash = '#explore';
   });
   $('home-search').addEventListener('submit', e => {
-    e.preventDefault(); F.q = $('home-q').value.trim().toLowerCase(); $('q').value = $('home-q').value;
+    e.preventDefault(); clearFilters(); F.q = $('home-q').value.trim().toLowerCase(); $('q').value = $('home-q').value;
     S.shown = 50; renderList(); location.hash = '#explore';
   });
 }
