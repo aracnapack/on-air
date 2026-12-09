@@ -2,7 +2,7 @@
 // Data format: see DATA_FORMAT.md. No libraries, no build step.
 
 const S = { turns: [], topics: [], dims: [], positions: [], shown: 50 };
-const F = { q: '', topic: new Set(), subtopic: new Set(), party: new Set(), format: new Set(), year: new Set(), conf: 0.5, interviewers: false, lang: 'de' };
+const F = { q: '', topic: new Set(), subtopic: new Set(), party: new Set(), format: new Set(), year: new Set(), conf: 0.25, interviewers: false, lang: 'de' };
 const PINS = [];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -193,7 +193,7 @@ function airtime({ party = '', format = '' } = {}) {
     if (party && t.party !== party) continue;
     if (format && t.format !== format) continue;
     for (const x of t.topics) {
-      if (x.confidence < 0.5) continue;
+      if (x.confidence < F.conf) continue;
       const k = `${x.topic}|${t.year}`;
       out[k] = out[k] || { total: 0, byParty: {} };
       out[k].total += t.n_words;
